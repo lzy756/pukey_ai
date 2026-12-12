@@ -1,0 +1,79 @@
+{
+  "discard": {
+    "class": "BCS_HandDiscardSelection",
+    "func": "Toggle",
+    "target": "discard_selection",
+    "params": {"Item": "$card"},
+    "verified": true
+  },
+  "confirm_discard": {
+    "class": "BCS_HandCardsWidget",
+    "func": "ConfirmDiscard",
+    "target": "hand_widget",
+    "params": {},
+    "verified": true
+  },
+  "select_glass": {
+    "class": "BCS_Glass",
+    "func": "Select",
+    "target": "glass",
+    "params": {"Selector": "$player"},
+    "verified": true
+  },
+  "dismiss_modal": {
+    "class": "WB_TutorialDialog_C",
+    "func": "Confirm",
+    "target": "modal",
+    "params": {},
+    "verified": true
+  },
+  "confirm_board": {
+    "class": "WB_Choise_C",
+    "func": "BndEvt__WB_Choise_NavButtonRight_K2Node_ComponentBoundEvent_6_OnPressedEvent__DelegateSignature",
+    "target": "choice_widget",
+    "params": {},
+    "verified": true
+  },
+  "reroll_board": {
+    "class": "WB_Choise_C",
+    "func": "BndEvt__WB_Choise_NavButtonLeft_K2Node_ComponentBoundEvent_7_OnPressedEvent__DelegateSignature",
+    "target": "choice_widget",
+    "params": {},
+    "verified": true
+  },
+  "play_card": {
+    "class": "GA_MainGameState_SelectTrickCard_C",
+    "func": "OnSelected_Card",
+    "target": "ga_select_trick",
+    "params": {"SkillItemData": "$card"},
+    "verified": true
+  },
+  "skip_trick": {
+    "class": "GA_MainGameState_SelectTrickCard_C",
+    "func": "On Battle Start",
+    "target": "ga_select_trick",
+    "params": {},
+    "verified": true
+  },
+  "accept_trick": {
+    "class": "WB_Choise_C",
+    "func": "BndEvt__WB_Choise_NavButtonRight_K2Node_ComponentBoundEvent_6_OnPressedEvent__DelegateSignature",
+    "target": "choice_widget",
+    "params": {},
+    "verified": true
+  },
+  "change_trick": {
+    "class": "WB_Choise_C",
+    "func": "BndEvt__WB_Choise_NavButtonLeft_K2Node_ComponentBoundEvent_7_OnPressedEvent__DelegateSignature",
+    "target": "choice_widget",
+    "params": {},
+    "verified": true
+  },
+  "coin_flip": {
+    "class": "WB_CoinFlip_C",
+    "func": "BndEvt__WB_CoinFlip_Button_24_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature",
+    "target": "coin_flip_widget",
+    "params": {},
+    "verified": true
+  }
+}

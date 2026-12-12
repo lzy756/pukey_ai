@@ -1,0 +1,24 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+
+# Per-installation state and diagnostics
+/logs/
+/offsets.json
+/keymap.json
+/layout.json
+
+# Native build outputs
+/native/*.dll
+/native/*.o
+/native/*.obj
+/native/*.pdb
+/native/*.lib
+/native/*.exp
+
+# Local Git history export
+/pukey_ai-main.bundle
